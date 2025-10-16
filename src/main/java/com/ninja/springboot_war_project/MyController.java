@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class MyController {
 @RequestMapping("/test")
 public String test () {
-	return " this is war project ";
+	return " this is war project deployment local successfull by jenkins  ";
 }
 }
